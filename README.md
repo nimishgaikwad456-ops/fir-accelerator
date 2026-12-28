@@ -1,29 +1,36 @@
 <!-- readme-templates:project -->
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/liftoff-hero-dark.svg">
-  <img alt="fir-accelerator. A rocket launch drawn like a long-exposure photograph, its trail curving over water. First command: git clone https://github.com/nimishgaikwad456-ops/fir-accelerator.git" src="./assets/liftoff-hero-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/block-party-hero-dark.svg">
+  <img alt="fir-accelerator. The name is built from bricks beside a blocky street concert, with a host on stage, an equaliser wall and a jumping crowd. 0 stars, 0 forks." src="./assets/block-party-hero-light.svg" width="100%">
 </picture>
 </p>
 
 <p align="center"><b>fir-accelerator</b></p>
 
-```bash
-git clone https://github.com/nimishgaikwad456-ops/fir-accelerator.git
-```
-
-<p align="center"><a href="#project-overview">Project overview</a> · <a href="#installation">Installation</a> · <a href="#usage">Usage</a> · <a href="#features">Features</a> · <a href="#technologies-used">Technologies used</a> · <a href="#project-structure">Project structure</a></p>
+<p align="center"><a href="#project-overview">Project overview</a> · <a href="#features">Features</a> · <a href="#installation">Installation</a> · <a href="#usage">Usage</a> · <a href="#technologies-used">Technologies used</a> · <a href="#project-structure">Project structure</a></p>
 
 ## Project overview
 
 A 16-tap pipelined low-pass Finite Impulse Response (FIR) filter, verified against a Python reference model.
 
+## Features
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/block-party-features-dark.svg">
+  <img alt="The features as an album tracklist: 16-tap low-pass filter." src="./assets/block-party-features-light.svg" width="100%">
+</picture>
+</p>
+
+- 16-tap low-pass filter: smooths out high-frequency content Pipelined design: splits the arithmetic into clocked stages Verilog RTL: hardware description of the filter Python reference model: used to check the hardware output
+
 ## Installation
 
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/liftoff-plan-dark.svg">
-  <img alt="The flight plan for installing: Clone (Get the code)." src="./assets/liftoff-plan-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/block-party-install-dark.svg">
+  <img alt="The install steps as an obstacle course: Clone (Get the code)." src="./assets/block-party-install-light.svg" width="100%">
 </picture>
 </p>
 
@@ -38,17 +45,6 @@ pip install numpy scipy matplotlib
 1.Run the Python model to generate the reference output: python <model_file>.py
 2.Simulate the Verilog testbench.
 3.Compare the two outputs.
-
-## Features
-
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/liftoff-payload-dark.svg">
-  <img alt="Features on cards: 16-tap low-pass filter." src="./assets/liftoff-payload-light.svg" width="100%">
-</picture>
-</p>
-
-- 16-tap low-pass filter: smooths out high-frequency content Pipelined design: splits the arithmetic into clocked stages Verilog RTL: hardware description of the filter Python reference model: used to check the hardware output
 
 ## Technologies used
 
@@ -102,7 +98,7 @@ Electronics and Telecommunication Engineering
 
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/liftoff-orbit-dark.svg">
-  <img alt="Now go build something." src="./assets/liftoff-orbit-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/block-party-encore-dark.svg">
+  <img alt="The whole crowd waving goodbye. Badge unlocked: You stayed for the encore." src="./assets/block-party-encore-light.svg" width="100%">
 </picture>
 </p>
